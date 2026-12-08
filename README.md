@@ -27,4 +27,7 @@ Voltage across collector-emitter	VCE = VC − VE
 Base current	IB	
 Collector current	IC	
 Current gain	β = IC / IB	
+
+
+
 Result: Thus, the BJT with voltage divider bias was designed using LTspice and the output was simulated and observed.
